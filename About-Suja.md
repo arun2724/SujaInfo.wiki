@@ -1,0 +1,4 @@
+# About **Suja**
+[Suja](www.sujainfo.com) is a technology services and solutions company with a strong industry focus on _**healthcare**_, pharmaceutical, government and product development. Our work enables hospitals, universities and research organizations to unleash innovative power of technologies, realize true value of data and empower communities towards a better and healthier future for all. We work closely with healthcare administrators, care givers, public health experts, researchers and citizens to make technologies work for health.
+
+With more than two decades of experience, we have designed and developed solutions for every thinkable aspect in the healthcare domain. Our teams also work with independent product development to help them achieve a robust portfolio of solutions in the _**healthcare**_ space.
